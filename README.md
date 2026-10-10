@@ -2,7 +2,7 @@
 
 'Tis I, a 3rd-year Computer Science BS + Math BS at Louisiana State University
 
-I've engineered data and backend systems using C#/.NET, C++, SQL, and Python across internships, research, clubs, and personal projects.
+I engineer data and backend systems using C#/.NET, C++, SQL, and Python across internships, research, clubs, and personal projects.
 
 ## Currently
 <pre>
