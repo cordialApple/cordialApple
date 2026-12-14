@@ -1,12 +1,13 @@
 # Hi, Brandon Here!
 
-'Tis I, a 3rd-year Computer Science BS + Math BS at Louisiana State University
+'Tis I, a 3rd-year computer science and mathematics double major at Louisiana State University
 
-I engineer data and backend systems using C#/.NET, C++, SQL, and Python across internships, research, clubs, and personal projects.
+I engineer end-to-end data and ML systems, from application layers and data ingestion to model training, benchmarking, and deployment.
 
 ## Currently
 <pre>
 🖥️ Data Acquisition Lead @ LSU Formula SAE Tiger Racing
-✨ Building SISHI, a learned retrieval system for Han characters based on visual proxies and spatial relations
+🖥️ Junior Data Engineer @ LSU College of Engineering
+✨ Building SiShi, a learned retrieval system for Han characters based on visual proxies and spatial relations
 ✨ Building STARfolio, a multi-modal STAR-story synthesizer and live mock technical interviewer
 </pre>
